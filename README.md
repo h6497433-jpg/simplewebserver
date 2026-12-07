@@ -1,5 +1,6 @@
 # EX01 Developing a Simple Webserver
-## Date:
+## Date: 07 - 12 - 2026
+
 
 ## AIM:
 To develop a simple webserver to serve html pages and display the Windows Specifications of your Laptop.
@@ -37,8 +38,14 @@ Open a browser and navigate to http://127.0.0.1:8000 (or the assigned port).
 
 ## PROGRAM:
 
+<img width="570" height="452" alt="Screenshot 2026-12-07 151227" src="https://github.com/user-attachments/assets/2c92f274-77ac-48cd-a753-43741843ad4f" />
+
+
 
 ## OUTPUT:
+
+<img width="702" height="568" alt="Screenshot 2026-12-07 151217" src="https://github.com/user-attachments/assets/066061c6-cc1c-436b-858c-483fc48a0349" />
+
 
 
 ## RESULT:
